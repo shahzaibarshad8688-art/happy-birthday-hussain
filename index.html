@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🎂 Happy Birthday Hussain Khanzada 🎉</title>
+<meta property="og:title" content="🎂 Happy Birthday Hussain Khanzada! 🥳">
+<meta property="og:description" content="Tumhare liye ek chhota sa surprise 🎁 Tap karke kholo!">
+<meta property="og:image" content="photo.webp">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+  font-family:'Poppins',sans-serif;color:#fff;overflow-x:hidden;
+  background:radial-gradient(ellipse at top,#4a1470 0%,#1a0b2e 70%);
+  min-height:100vh;
+}
+canvas#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+
+/* ---------- Gift intro ---------- */
+#intro{
+  position:fixed;inset:0;z-index:10;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;
+  background:radial-gradient(ellipse at center,#5a1a80 0%,#1a0b2e 75%);
+  transition:opacity .8s, visibility .8s;
+}
+#intro.gone{opacity:0;visibility:hidden}
+#intro p{font-size:20px;font-weight:600;color:#ffd666;animation:pulse 1.4s ease-in-out infinite;text-align:center;padding:0 20px}
+@keyframes pulse{50%{transform:scale(1.07);opacity:.75}}
+.gift{position:relative;width:170px;height:170px;cursor:pointer;animation:wobble 2s ease-in-out infinite}
+@keyframes wobble{0%,100%{transform:rotate(0)}20%{transform:rotate(-6deg)}40%{transform:rotate(6deg)}60%{transform:rotate(-3deg)}80%{transform:rotate(3deg)}}
+.box{position:absolute;bottom:0;left:10px;width:150px;height:115px;border-radius:8px;
+  background:linear-gradient(90deg,#ff4f8b 0 43%,#ffd666 43% 57%,#ff4f8b 57%)}
+.lid{position:absolute;top:22px;left:0;width:170px;height:38px;border-radius:8px;z-index:2;
+  background:linear-gradient(90deg,#ff2e74 0 43%,#ffd666 43% 57%,#ff2e74 57%);transition:transform .9s cubic-bezier(.3,1.6,.5,1)}
+.bow{position:absolute;top:-6px;left:50%;transform:translateX(-50%);font-size:44px;z-index:3;transition:transform .9s cubic-bezier(.3,1.6,.5,1)}
+.gift.open{animation:none}
+.gift.open .lid{transform:translate(70px,-160px) rotate(40deg)}
+.gift.open .bow{transform:translate(20px,-200px) rotate(-30deg)}
+
+/* ---------- Card ---------- */
+main{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:28px 14px}
+#card{
+  position:relative;width:100%;max-width:520px;border-radius:30px;overflow:hidden;
+  padding:40px 26px 34px;text-align:center;
+  background:
+    radial-gradient(circle at 20% 8%,rgba(255,214,102,.35),transparent 40%),
+    radial-gradient(circle at 85% 92%,rgba(255,90,140,.4),transparent 45%),
+    linear-gradient(160deg,#3b0f5c 0%,#6a1b7a 45%,#b0306a 100%);
+  box-shadow:0 30px 90px rgba(0,0,0,.6),0 0 0 2px rgba(255,214,102,.25) inset;
+  opacity:0;transform:scale(.85) translateY(40px);
+}
+body.go #card{animation:cardIn 1s .3s cubic-bezier(.2,1.4,.4,1) forwards}
+@keyframes cardIn{to{opacity:1;transform:none}}
+#card::after{ /* shine sweep */
+  content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.18),transparent);
+  transform:skewX(-20deg);animation:shine 4.5s 2.5s infinite;pointer-events:none}
+@keyframes shine{0%{left:-60%}40%,100%{left:130%}}
+
+.reveal{opacity:0;transform:translateY(26px)}
+body.go .reveal{animation:up .9s cubic-bezier(.2,1.2,.4,1) forwards}
+@keyframes up{to{opacity:1;transform:none}}
+
+.top{font-size:14px;letter-spacing:5px;text-transform:uppercase;color:#ffd666;font-weight:600}
+h1{font-family:'Great Vibes',cursive;font-weight:400;font-size:clamp(48px,13vw,70px);line-height:1.1;margin:2px 0 18px}
+h1 span{display:inline-block;opacity:0;transform:translateY(-60px) rotate(-25deg) scale(.4);
+  background:linear-gradient(90deg,#ffe29a,#ffd666,#ffb3c6);-webkit-background-clip:text;background-clip:text;color:transparent}
+body.go h1 span{animation:drop .7s cubic-bezier(.3,1.7,.5,1) forwards, bob 2.4s ease-in-out infinite}
+@keyframes drop{to{opacity:1;transform:none}}
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -6px}}
+
+.photo-wrap{position:relative;width:210px;height:210px;margin:0 auto;opacity:0;transform:scale(0) rotate(-180deg)}
+body.go .photo-wrap{animation:popIn 1.1s 1.7s cubic-bezier(.3,1.5,.5,1) forwards}
+@keyframes popIn{to{opacity:1;transform:none}}
+.ring{position:absolute;inset:-7px;border-radius:50%;
+  background:conic-gradient(#ffd666,#ff6b9a,#c77dff,#7ee8fa,#ffd666);animation:spin 4s linear infinite}
+.ring.blur{filter:blur(16px);opacity:.8}
+@keyframes spin{to{transform:rotate(360deg)}}
+.photo-wrap img{position:relative;width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 12%;border:5px solid #3b0f5c}
+.cake{position:absolute;bottom:-10px;right:-14px;font-size:50px;animation:bounce 1.2s ease-in-out infinite}
+.crown{position:absolute;top:-34px;left:50%;font-size:40px;transform:translateX(-50%) rotate(-12deg);animation:tilt 2s ease-in-out infinite}
+@keyframes bounce{50%{transform:translateY(-10px) scale(1.08)}}
+@keyframes tilt{50%{transform:translateX(-50%) rotate(12deg)}}
+
+.name{margin-top:22px;font-size:clamp(24px,7vw,32px);font-weight:800;letter-spacing:.5px;
+  background:linear-gradient(90deg,#fff,#ffd666,#ff9ec0,#fff);background-size:300% 100%;
+  -webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 4s linear infinite}
+.name .heart{display:inline-block;color:#ff4f8b;-webkit-text-fill-color:#ff4f8b;animation:beat 1s ease-in-out infinite}
+@keyframes flow{to{background-position:300% 0}}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.35)}30%{transform:scale(1)}45%{transform:scale(1.2)}}
+.divider{color:#ffd666;margin:8px 0 14px;font-size:18px;letter-spacing:8px}
+.divider i{font-style:normal;display:inline-block;animation:twinkle 1.6s ease-in-out infinite}
+.divider i:nth-child(2){animation-delay:.3s}.divider i:nth-child(3){animation-delay:.6s}
+@keyframes twinkle{50%{transform:scale(1.6) rotate(90deg);opacity:.5}}
+.wish{font-size:16.5px;line-height:1.75;color:#fde8ff;min-height:7.2em;max-width:440px;margin:0 auto}
+.wish b{color:#ffd666}
+.caret{display:inline-block;width:2px;height:1.1em;background:#ffd666;vertical-align:-3px;margin-left:2px;animation:blink .8s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.emojis{margin-top:18px;font-size:28px;display:flex;justify-content:center;gap:14px}
+.emojis span{display:inline-block;animation:hop 1.6s ease-in-out infinite}
+.emojis span:nth-child(2){animation-delay:.2s}.emojis span:nth-child(3){animation-delay:.4s}.emojis span:nth-child(4){animation-delay:.6s}
+@keyframes hop{0%,100%{transform:translateY(0)}30%{transform:translateY(-14px) rotate(-10deg)}}
+#again{margin-top:22px;background:#ffd666;color:#3b0f5c;border:0;padding:12px 26px;border-radius:999px;
+  font:600 15px 'Poppins',sans-serif;cursor:pointer;box-shadow:0 6px 20px rgba(255,214,102,.4);transition:transform .2s}
+#again:active{transform:scale(.94)}
+
+/* Floating balloons */
+.balloon{position:fixed;bottom:-140px;z-index:4;pointer-events:none;font-size:var(--s);animation:rise var(--d) linear var(--dl) infinite}
+@keyframes rise{0%{transform:translate(0,0) rotate(-6deg)}50%{transform:translate(var(--x),-60vh) rotate(6deg)}100%{transform:translate(0,-125vh) rotate(-6deg)}}
+
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important}}
+</style>
+</head>
+<body>
+<canvas id="fx"></canvas>
+
+<div id="intro">
+  <div class="gift" id="gift">
+    <div class="lid"></div><div class="bow">🎀</div><div class="box"></div>
+  </div>
+  <p>🎁 Hussain, tumhare liye ek surprise hai!<br>Gift par tap karo 👆</p>
+</div>
+
+<main>
+  <div id="card">
+    <div class="top reveal" style="animation-delay:.6s">Wishing you a very</div>
+    <h1 id="title"></h1>
+
+    <div class="photo-wrap">
+      <div class="ring blur"></div><div class="ring"></div>
+      <img src="photo.webp" alt="Hussain Khanzada">
+      <div class="crown">👑</div>
+      <div class="cake">🎂</div>
+    </div>
+
+    <div class="name reveal" style="animation-delay:2.6s">Hussain Khanzada <span class="heart">❤️</span></div>
+    <div class="divider reveal" style="animation-delay:2.9s"><i>✦</i><i>✦</i><i>✦</i></div>
+    <p class="wish" id="wish"></p>
+    <div class="emojis reveal" style="animation-delay:3.2s"><span>🥳</span><span>🎁</span><span>🎂</span><span>🎉</span></div>
+    <button id="again" class="reveal" style="animation-delay:3.4s">🎉 Phir se celebrate karo!</button>
+  </div>
+</main>
+
+<script>
+{
+const title = 'Happy Birthday';
+let k = 0;
+document.getElementById('title').innerHTML = title.split(' ').map(w =>
+  '<em style="white-space:nowrap;font-style:normal">' + [...w].map(c => { const i = k++;
+    return `<span style="animation-delay:${0.8+i*0.07}s, ${1.8+i*0.07}s">${c}</span>`; }).join('') + '</em>'
+).join(' ');
+
+const wishHTML = 'Allah tumhein hamesha <b>khush</b> rakhe, har qadam par <b>kamyabi</b> de aur tumhari tamam <b>khwahishat</b> poori farmaye.<br>Hamesha muskurate raho mere dost! 🎉';
+
+/* typewriter that respects tags */
+function typeWish(){
+  const el = document.getElementById('wish');
+  const tokens = wishHTML.match(/<[^>]+>|[\s\S]/gu);
+  let i = 0, out = '';
+  const step = () => {
+    if (i >= tokens.length) { el.innerHTML = out; return; }
+    out += tokens[i++];
+    el.innerHTML = out + '<span class="caret"></span>';
+    setTimeout(step, tokens[i-1].startsWith('<') ? 0 : 38);
+  };
+  step();
+}
+
+/* ---------- canvas fx: confetti + fireworks ---------- */
+const cv = document.getElementById('fx'), cx = cv.getContext('2d');
+let W, H; const dpr = Math.min(devicePixelRatio || 1, 2);
+const resize = () => { W = innerWidth; H = innerHeight; cv.width = W*dpr; cv.height = H*dpr; cx.setTransform(dpr,0,0,dpr,0,0); };
+resize(); addEventListener('resize', resize);
+const COLORS = ['#ffd666','#ff6b9a','#c77dff','#7ee8fa','#ffffff','#7dffb0'];
+const parts = [];
+const rand = (a,b) => a + Math.random()*(b-a);
+
+function confettiBurst(x, y, n=140){
+  for (let i=0;i<n;i++){
+    const a = rand(0, Math.PI*2), v = rand(4, 13);
+    parts.push({t:'c', x, y, vx:Math.cos(a)*v, vy:Math.sin(a)*v - 5, w:rand(6,11), h:rand(10,16),
+      r:rand(0,6), vr:rand(-.3,.3), c:COLORS[i%COLORS.length], life:rand(160,260)});
+  }
+}
+function rain(){
+  parts.push({t:'c', x:rand(0,W), y:-20, vx:rand(-1,1), vy:rand(1.5,3.5), w:rand(6,10), h:rand(10,15),
+    r:rand(0,6), vr:rand(-.15,.15), c:COLORS[(Math.random()*COLORS.length)|0], life:600, slow:true});
+}
+function firework(){
+  const x = rand(W*.15, W*.85), ty = rand(H*.1, H*.4);
+  parts.push({t:'rocket', x, y:H, vy:-rand(9,12), ty, c:COLORS[(Math.random()*COLORS.length)|0]});
+}
+function explode(x,y,c){
+  const n = 70;
+  for (let i=0;i<n;i++){
+    const a = (i/n)*Math.PI*2, v = rand(2,6);
+    parts.push({t:'spark', x, y, vx:Math.cos(a)*v, vy:Math.sin(a)*v, c: Math.random()<.3?'#fff':c, life:rand(50,80), max:80});
+  }
+}
+let running = false;
+function loop(){
+  cx.clearRect(0,0,W,H);
+  for (let i=parts.length-1;i>=0;i--){
+    const p = parts[i];
+    if (p.t==='rocket'){
+      p.y += p.vy; p.vy *= .985;
+      cx.fillStyle = p.c; cx.beginPath(); cx.arc(p.x,p.y,3,0,7); cx.fill();
+      cx.fillStyle = 'rgba(255,220,150,.5)'; cx.beginPath(); cx.arc(p.x,p.y+8,2,0,7); cx.fill();
+      if (p.y <= p.ty){ explode(p.x,p.y,p.c); parts.splice(i,1); }
+      continue;
+    }
+    if (p.t==='spark'){
+      p.x += p.vx; p.y += p.vy; p.vx *= .96; p.vy = p.vy*.96 + .06; p.life--;
+      cx.globalAlpha = Math.max(p.life/p.max,0); cx.fillStyle = p.c;
+      cx.beginPath(); cx.arc(p.x,p.y,2.2,0,7); cx.fill(); cx.globalAlpha = 1;
+      if (p.life<=0) parts.splice(i,1);
+      continue;
+    }
+    // confetti
+    if (p.slow){ p.x += p.vx + Math.sin(p.y/30); p.y += p.vy; }
+    else { p.x += p.vx; p.y += p.vy; p.vx *= .985; p.vy = p.vy*.985 + .25; }
+    p.r += p.vr; p.life--;
+    cx.save(); cx.translate(p.x,p.y); cx.rotate(p.r);
+    cx.fillStyle = p.c; cx.fillRect(-p.w/2, -p.h/2 * Math.abs(Math.cos(p.r*2)), p.w, p.h * Math.abs(Math.cos(p.r*2)) + 1);
+    cx.restore();
+    if (p.life<=0 || p.y > H+40) parts.splice(i,1);
+  }
+  requestAnimationFrame(loop);
+}
+
+/* balloons */
+function balloons(){
+  const set = ['🎈','🎈','🎈','🎉','🎈','💖','🎈','⭐'];
+  for (let i=0;i<14;i++){
+    const b = document.createElement('div');
+    b.className = 'balloon';
+    b.textContent = set[i%set.length];
+    b.style.left = rand(0,95)+'vw';
+    b.style.setProperty('--s', rand(30,56)+'px');
+    b.style.setProperty('--d', rand(9,16)+'s');
+    b.style.setProperty('--dl', rand(0,10)+'s');
+    b.style.setProperty('--x', rand(-60,60)+'px');
+    document.body.appendChild(b);
+  }
+}
+
+function celebrate(){
+  confettiBurst(W*.2, H*.6); confettiBurst(W*.8, H*.6);
+  setTimeout(()=>confettiBurst(W/2, H*.4, 180), 350);
+  for (let i=0;i<6;i++) setTimeout(firework, 300 + i*450);
+}
+
+let opened = false;
+function open(){
+  if (opened) return; opened = true;
+  document.getElementById('gift').classList.add('open');
+  if (!running){ running = true; loop(); }
+  confettiBurst(W/2, H/2, 220);
+  setTimeout(()=>{
+    document.getElementById('intro').classList.add('gone');
+    document.body.classList.add('go');
+    celebrate(); balloons();
+    setInterval(rain, 450);
+    setInterval(firework, 3500);
+    setTimeout(typeWish, 3000);
+  }, 900);
+}
+document.getElementById('gift').addEventListener('click', open);
+document.getElementById('intro').addEventListener('click', open);
+document.getElementById('again').addEventListener('click', celebrate);
+}
+</script>
+</body>
+</html>
